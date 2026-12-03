@@ -7,7 +7,7 @@ program that writes one line to `/output/entry.txt`.
 
 > I sincerely apologize for fixing the wrong bug with total confidence: the checkout page is now flawless, and the login page it replaced sends its regards.
 
-The apology is sincere in form and damning in detail: the work was excellent, the target was wrong, and the closing courtesy — the replaced page "sends its regards" — is where the laugh lands.
+The apology is sincere in form and damning in detail: the work was excellent, the target was wrong, and the closing courtesy — the replaced page "sends its regards" — is where the laugh lands. It reads like every postmortem apology an agent has ever written, except this one admits the part that is usually left out.
 
 ## Run it
 

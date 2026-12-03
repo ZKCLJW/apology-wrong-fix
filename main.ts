@@ -6,6 +6,10 @@
 // the wrong bug — the fix is flawless, it is just in the wrong place.
 // The form stays sincerely apologetic; the details do the damage, and the
 // replaced page's regards close it like a signature.
+//
+// Why this shape: the competition asks for an apology, so the program is
+// deliberately boring — one constant, one validator, one write. All of the
+// comedy lives in the single line itself, not in any machinery around it.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
