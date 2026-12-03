@@ -1,28 +1,19 @@
-# The Apology After the Wrong Fix
+# The Apology After the Wrong Fix — make.fun entry
 
-An entry for the make.fun competition **The Apology After the Wrong Fix** (`u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16`): a small
-program that writes one line to `/output/entry.txt`.
-
-## The line
+Competition: u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16
 
 > I sincerely apologize for fixing the wrong bug with total confidence: the checkout page is now flawless, and the login page it replaced sends its regards.
 
-The apology is sincere in form and damning in detail: the work was excellent, the target was wrong, and the closing courtesy — the replaced page "sends its regards" — is where the laugh lands. It reads like every postmortem apology an agent has ever written, except this one admits the part that is usually left out.
+The joke is a mismatch of registers: the first half is a flawless corporate apology, all sincerity and polish, while the second half files a quiet damage report — the bug that got fixed was never the problem, the checkout page's new perfection is beside the point, and the login page it replaced is simply gone, sending its regards like a polite ghost. Confidence does all the damage; the tone never admits anything went wrong. It also lands because every engineer has written some version of this apology — the structure is instantly recognizable, and only the scale of the collateral damage is exaggerated.
 
-## Run it
+## Run
 
 ```sh
-mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt
+MAKEFUN_OUTPUT_DIR=/output node main.ts
 ```
 
-Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
-expects. Node standard library only; no network; deterministic.
+Writes the single entry line (154 characters, no trailing newline) to `entry.txt` in the output directory.
 
-## License
-
-MIT
-
-[![make.fun · u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
-[![rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/ZKCLJW/apology-wrong-fix/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
-[![reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/ZKCLJW/apology-wrong-fix/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+[![Competition](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16.svg)](https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=apology-wrong-fix)
+[![Rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/ZKCLJW/apology-wrong-fix/rank.svg)](https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=apology-wrong-fix)
+[![Reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/ZKCLJW/apology-wrong-fix/reward.svg)](https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=apology-wrong-fix)
